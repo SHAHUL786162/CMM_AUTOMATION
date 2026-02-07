@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>CMM Email Recipient Manager</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+        }
+        .container {
+            max-width: 420px;
+            background: white;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+        h2 {
+            text-align: center;
+        }
+        .item {
+            display: flex;
+            justify-content: space-between;
+            background: #eee;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 5px;
+        }
+        button {
+            cursor: pointer;
+        }
+        .delete {
+            background: red;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            padding: 3px 8px;
+        }
+        .add {
+            margin-top: 10px;
+            display: flex;
+        }
+        input {
+            flex: 1;
+            padding: 8px;
+        }
+        .save {
+            width: 100%;
+            margin-top: 15px;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            border-radius: 6px;
+        }
+        .msg {
+            text-align: center;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+<div class="container">
+    <h2>Manage Email Recipients</h2>
+
+    <div id="list"></div>
+
+    <div class="add">
+        <input id="emailInput" placeholder="Enter email ID">
+        <button onclick="addEmail()">Add</button>
+    </div>
+
+    <button class="save" onclick="save()">Save</button>
+
+    <div id="msg" class="msg"></div>
+</div>
+
+<script>
+let emails = [];
+
+function render() {
+    const list = document.getElementById("list");
+    list.innerHTML = "";
+    emails.forEach((e, i) => {
+        list.innerHTML += `
+            <div class="item">
+                ${e}
+                <button class="delete" onclick="remove(${i})">X</button>
+            </div>`;
+    });
+}
+
+function addEmail() {
+    const val = document.getElementById("emailInput").value.trim();
+    if (!val.includes("@")) {
+        show("Invalid email", "red");
+        return;
+    }
+    emails.push(val);
+    document.getElementById("emailInput").value = "";
+    render();
+}
+
+function remove(i) {
+    emails.splice(i, 1);
+    render();
+}
+
+function save() {
+    fetch("/numbers", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ numbers: emails })
+    })
+    .then(r => r.json())
+    .then(() => show("Saved successfully", "green"));
+}
+
+function show(msg, color) {
+    const m = document.getElementById("msg");
+    m.innerText = msg;
+    m.style.color = color;
+}
+
+fetch("/numbers")
+    .then(r => r.json())
+    .then(d => {
+        emails = d.numbers || [];
+        render();
+    });
+</script>
+</body>
+</html>

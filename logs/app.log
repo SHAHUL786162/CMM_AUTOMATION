@@ -1,0 +1,812 @@
+2025-12-11 12:45:26,535 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-11 12:45:26,536 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-11 12:45:26,537 [INFO] (main.py:87) Starting file watcher.
+2025-12-11 12:45:26,541 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-11 12:45:26,541 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-11 12:51:43,508 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-11 12:51:43,547 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-11 12:51:43,548 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-11 12:51:44,576 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-11 12:51:50,513 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-11 12:51:50,514 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-11 12:51:50,515 [INFO] (main.py:87) Starting file watcher.
+2025-12-11 12:51:50,518 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-11 12:51:50,518 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-11 12:52:18,417 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-11 12:52:18,418 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-11 13:16:20,348 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 13:16:20,349 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 13:16:20,751 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 13:16:20,752 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-11 13:16:20
+2025-12-11 13:16:20,754 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-11 13:16:20,789 [INFO] (whatsapp_api.py:60) Uploading PDF to WhatsApp Cloud API...
+2025-12-11 13:16:21,743 [ERROR] (whatsapp_api.py:69) Upload failed [400]: {"error":{"message":"Unsupported post request. Object with ID 'media' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https:\/\/developers.facebook.com\/docs\/graph-api","type":"GraphMethodException","code":100,"error_subcode":33,"fbtrace_id":"Ade8aYE99i3jnRFMXxJCTdY"}}
+2025-12-11 13:16:21,746 [ERROR] (sender.py:68) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 13:16:21,750 [ERROR] (utils.py:143) Moved to failed folder: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 13:17:16,431 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-11 13:17:16,522 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-11 13:17:16,522 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-11 13:17:17,555 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-11 19:34:26,388 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-11 19:34:26,390 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-11 19:34:26,392 [INFO] (main.py:87) Starting file watcher.
+2025-12-11 19:34:26,395 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-11 19:34:26,397 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-11 19:35:02,806 [INFO] (file_watcher.py:55) New file detected: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:35:02,807 [INFO] (utils.py:87) Waiting for file copy to complete: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:35:03,210 [INFO] (utils.py:99) File copy completed: data/incoming\HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:35:03,211 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-11 19:35:02
+2025-12-11 19:35:03,212 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-11 19:35:03,246 [INFO] (whatsapp_api.py:60) Uploading PDF to WhatsApp Cloud API...
+2025-12-11 19:35:06,755 [ERROR] (whatsapp_api.py:69) Upload failed [400]: {"error":{"message":"(#100) The parameter messaging_product is required.","type":"OAuthException","code":100,"fbtrace_id":"AcShgSbUhkqESgV3izPmKOX"}}
+2025-12-11 19:35:06,758 [ERROR] (sender.py:68) Upload failed for HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:35:06,765 [ERROR] (utils.py:143) Moved to failed folder: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:37:46,346 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-11 19:37:46,715 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-11 19:37:46,715 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-11 19:37:47,738 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-11 19:38:35,544 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-11 19:38:35,546 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-11 19:38:35,547 [INFO] (main.py:87) Starting file watcher.
+2025-12-11 19:38:35,552 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-11 19:38:35,553 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-11 19:38:45,788 [INFO] (file_watcher.py:55) New file detected: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:38:45,789 [INFO] (utils.py:87) Waiting for file copy to complete: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:38:46,190 [INFO] (utils.py:99) File copy completed: data/incoming\HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:38:46,191 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-11 19:38:45
+2025-12-11 19:38:46,192 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-11 19:38:46,231 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-11 19:38:48,768 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 871035302039825
+2025-12-11 19:38:48,770 [INFO] (sender.py:71) Upload successful. Media ID: 871035302039825
+2025-12-11 19:38:48,771 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-11 19:38:49,812 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"ACGgKCrt95bTrgiwp70Dbtu"}}
+2025-12-11 19:38:49,814 [ERROR] (sender.py:97) Failed sending to +918072650412 on attempt 1
+2025-12-11 19:38:49,815 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 2/3)
+2025-12-11 19:38:50,654 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"A1hQwqwh8iG5ZO2MwEs7VwV"}}
+2025-12-11 19:38:50,657 [ERROR] (sender.py:97) Failed sending to +918072650412 on attempt 2
+2025-12-11 19:38:50,658 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 3/3)
+2025-12-11 19:38:51,423 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"AVXQHZ081MTtcgVg8Tqoimi"}}
+2025-12-11 19:38:51,426 [ERROR] (sender.py:97) Failed sending to +918072650412 on attempt 3
+2025-12-11 19:38:51,427 [INFO] (sender.py:82) Sending to +917305786725 (Attempt 1/3)
+2025-12-11 19:38:52,031 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"A_WhLZqnHWnsuowLIZo4awJ"}}
+2025-12-11 19:38:52,033 [ERROR] (sender.py:97) Failed sending to +917305786725 on attempt 1
+2025-12-11 19:38:52,035 [INFO] (sender.py:82) Sending to +917305786725 (Attempt 2/3)
+2025-12-11 19:38:52,646 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"AbyJ89o3NikVRnMrIUljhR7"}}
+2025-12-11 19:38:52,649 [ERROR] (sender.py:97) Failed sending to +917305786725 on attempt 2
+2025-12-11 19:38:52,650 [INFO] (sender.py:82) Sending to +917305786725 (Attempt 3/3)
+2025-12-11 19:38:53,673 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"AKBzuLT3To3INg15rQt12he"}}
+2025-12-11 19:38:53,676 [ERROR] (sender.py:97) Failed sending to +917305786725 on attempt 3
+2025-12-11 19:38:53,677 [ERROR] (sender.py:108) SEND FAILED: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:38:53,680 [ERROR] (utils.py:143) Moved to failed folder: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:44:35,698 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-11 19:44:35,944 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-11 19:44:35,952 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-11 19:44:36,989 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-11 19:44:42,301 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-11 19:44:42,303 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-11 19:44:42,304 [INFO] (main.py:87) Starting file watcher.
+2025-12-11 19:44:42,309 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-11 19:44:42,310 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-11 19:44:57,571 [INFO] (file_watcher.py:55) New file detected: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:44:57,571 [INFO] (utils.py:87) Waiting for file copy to complete: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:44:57,974 [INFO] (utils.py:99) File copy completed: data/incoming\HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:44:57,977 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-11 19:44:57
+2025-12-11 19:44:57,979 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-11 19:44:58,019 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-11 19:45:00,362 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1854628085444895
+2025-12-11 19:45:00,364 [INFO] (sender.py:71) Upload successful. Media ID: 1854628085444895
+2025-12-11 19:45:00,365 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-11 19:45:01,610 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-11 19:45:01,612 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-11 19:45:01,613 [INFO] (sender.py:82) Sending to +917305786725 (Attempt 1/3)
+2025-12-11 19:45:02,465 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"AbtM6k_IK4R-gYDV_0oolAo"}}
+2025-12-11 19:45:02,468 [ERROR] (sender.py:97) Failed sending to +917305786725 on attempt 1
+2025-12-11 19:45:02,469 [INFO] (sender.py:82) Sending to +917305786725 (Attempt 2/3)
+2025-12-11 19:45:03,006 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"AUeDmeNpdw1N91H8TYVHf3n"}}
+2025-12-11 19:45:03,009 [ERROR] (sender.py:97) Failed sending to +917305786725 on attempt 2
+2025-12-11 19:45:03,010 [INFO] (sender.py:82) Sending to +917305786725 (Attempt 3/3)
+2025-12-11 19:45:03,535 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"(#131030) Recipient phone number not in allowed list","type":"OAuthException","code":131030,"error_data":{"messaging_product":"whatsapp","details":"Recipient phone number not in allowed list: Add recipient phone number to recipient list and try again."},"fbtrace_id":"AsiWCK4jwvODi8hurrJjb6i"}}
+2025-12-11 19:45:03,537 [ERROR] (sender.py:97) Failed sending to +917305786725 on attempt 3
+2025-12-11 19:45:03,538 [ERROR] (sender.py:108) SEND FAILED: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:45:03,542 [ERROR] (utils.py:143) Moved to failed folder: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:48:43,758 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-11 19:48:43,760 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-11 19:48:50,822 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-11 19:48:51,271 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-11 19:48:51,272 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-11 19:48:52,294 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-11 19:48:57,138 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-11 19:48:57,140 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-11 19:48:57,141 [INFO] (main.py:87) Starting file watcher.
+2025-12-11 19:48:57,146 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-11 19:48:57,146 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-11 19:49:10,944 [INFO] (file_watcher.py:55) New file detected: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:49:10,945 [INFO] (utils.py:87) Waiting for file copy to complete: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:49:11,346 [INFO] (utils.py:99) File copy completed: data/incoming\HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:49:11,348 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-11 19:49:10
+2025-12-11 19:49:11,350 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-11 19:49:11,400 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-11 19:49:13,605 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 32730067159975396
+2025-12-11 19:49:13,607 [INFO] (sender.py:71) Upload successful. Media ID: 32730067159975396
+2025-12-11 19:49:13,609 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-11 19:49:14,736 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-11 19:49:14,738 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-11 19:49:14,739 [INFO] (sender.py:106) SEND SUCCESS: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 19:49:14,741 [INFO] (utils.py:125) Deleted file: data/incoming\HF-128-OP-50-60-SETTING.pdf
+2025-12-11 20:05:31,943 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-11 20:05:31,944 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-11 20:05:34,209 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-11 20:05:34,210 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-11 20:05:47,324 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:05:47,325 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:05:47,726 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:05:47,728 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-11 20:05:47
+2025-12-11 20:05:47,730 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-11 20:05:47,785 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-11 20:05:49,629 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1969545906943481
+2025-12-11 20:05:49,632 [INFO] (sender.py:71) Upload successful. Media ID: 1969545906943481
+2025-12-11 20:05:49,633 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-11 20:05:51,198 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-11 20:05:51,200 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-11 20:05:51,201 [INFO] (sender.py:82) Sending to +919940067464 (Attempt 1/3)
+2025-12-11 20:05:52,803 [INFO] (whatsapp_api.py:119) Send OK → +919940067464
+2025-12-11 20:05:52,805 [INFO] (sender.py:94) Successfully sent to +919940067464
+2025-12-11 20:05:52,806 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:05:52,808 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:19:06,747 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-11 20:19:06,874 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-11 20:19:06,874 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-11 20:19:07,905 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-11 20:22:00,282 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-11 20:22:00,284 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-11 20:22:00,285 [INFO] (main.py:87) Starting file watcher.
+2025-12-11 20:22:00,289 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-11 20:22:00,290 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-11 20:22:02,850 [INFO] (file_watcher.py:55) New file detected: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 20:22:02,851 [INFO] (utils.py:87) Waiting for file copy to complete: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 20:22:03,255 [INFO] (utils.py:99) File copy completed: data/incoming\HF-128-OP-50-60-SETTING.pdf
+2025-12-11 20:22:03,256 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-11 20:21:43
+2025-12-11 20:22:03,258 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-11 20:22:03,303 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-11 20:22:05,902 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 889973783714059
+2025-12-11 20:22:05,905 [INFO] (sender.py:71) Upload successful. Media ID: 889973783714059
+2025-12-11 20:22:05,905 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-11 20:22:07,500 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-11 20:22:07,502 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-11 20:22:07,503 [INFO] (sender.py:82) Sending to +919940067464 (Attempt 1/3)
+2025-12-11 20:22:09,292 [INFO] (whatsapp_api.py:119) Send OK → +919940067464
+2025-12-11 20:22:09,293 [INFO] (sender.py:94) Successfully sent to +919940067464
+2025-12-11 20:22:09,294 [INFO] (sender.py:106) SEND SUCCESS: HF-128-OP-50-60-SETTING.pdf
+2025-12-11 20:22:09,296 [INFO] (utils.py:125) Deleted file: data/incoming\HF-128-OP-50-60-SETTING.pdf
+2025-12-11 20:23:15,433 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:23:15,434 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:23:15,835 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:23:15,837 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-11 20:23:15
+2025-12-11 20:23:15,839 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-11 20:23:15,879 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-11 20:23:17,683 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 4322009104743533
+2025-12-11 20:23:17,685 [INFO] (sender.py:71) Upload successful. Media ID: 4322009104743533
+2025-12-11 20:23:17,686 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-11 20:23:18,912 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-11 20:23:18,914 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-11 20:23:18,915 [INFO] (sender.py:82) Sending to +919940067464 (Attempt 1/3)
+2025-12-11 20:23:20,575 [INFO] (whatsapp_api.py:119) Send OK → +919940067464
+2025-12-11 20:23:20,577 [INFO] (sender.py:94) Successfully sent to +919940067464
+2025-12-11 20:23:20,577 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:23:20,580 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-11 20:24:37,957 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-11 20:24:38,025 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-11 20:24:38,026 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-11 20:24:39,067 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-12 07:21:08,621 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-12 07:21:08,625 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-12 07:21:08,626 [INFO] (main.py:87) Starting file watcher.
+2025-12-12 07:21:08,632 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-12 07:21:08,632 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-12 07:21:47,426 [INFO] (file_watcher.py:55) New file detected: R2022-BTech_IT-02April25.pdf
+2025-12-12 07:21:47,427 [INFO] (utils.py:87) Waiting for file copy to complete: R2022-BTech_IT-02April25.pdf
+2025-12-12 07:21:47,828 [INFO] (utils.py:99) File copy completed: data/incoming\R2022-BTech_IT-02April25.pdf
+2025-12-12 07:21:47,829 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-12 07:21:47
+2025-12-12 07:21:47,831 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-12 07:21:47,919 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-12 07:24:55,036 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Friday, 12-Dec-25 08:00:00 PST. The current time is Friday, 12-Dec-25 17:52:40 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AjubabCBfMhKtwQp14g-PvS"}}
+2025-12-12 07:24:55,041 [ERROR] (sender.py:68) Upload failed for R2022-BTech_IT-02April25.pdf
+2025-12-12 07:24:55,045 [ERROR] (utils.py:143) Moved to failed folder: R2022-BTech_IT-02April25.pdf
+2025-12-12 07:28:48,754 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-12 07:28:48,868 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-12 07:28:48,868 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-12 07:28:49,902 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-12 13:27:59,522 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-12 13:27:59,543 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-12 13:27:59,546 [INFO] (main.py:87) Starting file watcher.
+2025-12-12 13:27:59,554 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-12 13:27:59,555 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-12 13:32:07,506 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:32:07,506 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:32:07,908 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:32:07,910 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-12 13:32:07
+2025-12-12 13:32:07,914 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-12 13:32:07,918 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-12 13:32:10,068 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1168814581635558
+2025-12-12 13:32:10,068 [INFO] (sender.py:71) Upload successful. Media ID: 1168814581635558
+2025-12-12 13:32:10,069 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-12 13:32:11,853 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-12 13:32:11,855 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-12 13:32:11,856 [INFO] (sender.py:82) Sending to +919940067464 (Attempt 1/3)
+2025-12-12 13:32:13,754 [INFO] (whatsapp_api.py:119) Send OK → +919940067464
+2025-12-12 13:32:13,756 [INFO] (sender.py:94) Successfully sent to +919940067464
+2025-12-12 13:32:13,757 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:32:13,759 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:32:29,686 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-12 13:32:30,016 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-12 13:32:30,017 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-12 13:32:31,054 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-12 13:33:13,531 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-12 13:33:13,533 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-12 13:33:13,534 [INFO] (main.py:87) Starting file watcher.
+2025-12-12 13:33:13,538 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-12 13:33:13,538 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-12 13:33:28,424 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-12 13:33:28,426 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-12 13:33:39,221 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:33:39,221 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:33:39,623 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:33:39,625 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-12 13:33:39
+2025-12-12 13:33:39,626 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-12 13:33:39,674 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-12 13:33:41,409 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 869586542280313
+2025-12-12 13:33:41,413 [INFO] (sender.py:71) Upload successful. Media ID: 869586542280313
+2025-12-12 13:33:41,414 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-12 13:33:42,846 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-12 13:33:42,848 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-12 13:33:42,849 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:33:42,852 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:34:14,626 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-12 13:34:15,106 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-12 13:34:15,107 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-12 13:34:16,116 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-12 13:34:57,305 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-12 13:34:57,318 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-12 13:34:57,319 [INFO] (main.py:87) Starting file watcher.
+2025-12-12 13:34:57,324 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-12 13:34:57,324 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-12 13:35:14,211 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-12 13:35:14,213 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-12 13:35:21,205 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:35:21,206 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:35:21,609 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:35:21,610 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-12 13:35:21
+2025-12-12 13:35:21,612 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-12 13:35:21,653 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-12 13:35:23,604 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1761573947870858
+2025-12-12 13:35:23,606 [INFO] (sender.py:71) Upload successful. Media ID: 1761573947870858
+2025-12-12 13:35:23,607 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-12 13:35:25,446 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-12 13:35:25,447 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-12 13:35:25,449 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:35:25,452 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:35:59,608 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-12 13:35:59,899 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-12 13:35:59,918 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-12 13:36:00,950 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-12 13:47:09,373 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-12 13:47:09,391 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-12 13:47:09,393 [INFO] (main.py:87) Starting file watcher.
+2025-12-12 13:47:09,401 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-12 13:47:09,401 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-12 13:47:33,462 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-12 13:47:33,938 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-12 13:47:33,938 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-12 13:47:34,965 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-12 13:47:41,497 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-12 13:47:41,499 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-12 13:47:41,500 [INFO] (main.py:87) Starting file watcher.
+2025-12-12 13:47:41,503 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-12 13:47:41,504 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-12 13:49:22,765 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-12 13:49:23,115 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-12 13:49:23,119 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-12 13:49:24,154 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-12 13:49:52,651 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-12 13:49:52,653 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-12 13:49:52,654 [INFO] (main.py:87) Starting file watcher.
+2025-12-12 13:49:52,658 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-12 13:49:52,658 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-12 13:49:59,432 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-12 13:49:59,434 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-12 13:50:14,307 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:50:14,308 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:50:14,710 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:50:14,711 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-12 13:50:14
+2025-12-12 13:50:14,713 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-12 13:50:14,761 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-12 13:50:16,728 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 798604746547215
+2025-12-12 13:50:16,730 [INFO] (sender.py:71) Upload successful. Media ID: 798604746547215
+2025-12-12 13:50:16,731 [INFO] (sender.py:82) Sending to  (Attempt 1/3)
+2025-12-12 13:50:17,242 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"The parameter to is required.","type":"OAuthException","code":100,"fbtrace_id":"AvYKiL7Zoalx4woO1kS0IL7"}}
+2025-12-12 13:50:17,245 [ERROR] (sender.py:97) Failed sending to  on attempt 1
+2025-12-12 13:50:17,246 [INFO] (sender.py:82) Sending to  (Attempt 2/3)
+2025-12-12 13:50:17,852 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"The parameter to is required.","type":"OAuthException","code":100,"fbtrace_id":"Auip8Kf-4m7-zy1bTvRmdst"}}
+2025-12-12 13:50:17,855 [ERROR] (sender.py:97) Failed sending to  on attempt 2
+2025-12-12 13:50:17,856 [INFO] (sender.py:82) Sending to  (Attempt 3/3)
+2025-12-12 13:50:18,313 [ERROR] (whatsapp_api.py:116) Send failed [400]: {"error":{"message":"The parameter to is required.","type":"OAuthException","code":100,"fbtrace_id":"AkcIP3wy0bKo_9mhwhDqpXu"}}
+2025-12-12 13:50:18,316 [ERROR] (sender.py:97) Failed sending to  on attempt 3
+2025-12-12 13:50:18,317 [ERROR] (sender.py:108) SEND FAILED: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:50:18,321 [ERROR] (utils.py:143) Moved to failed folder: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:51:32,461 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-12 13:51:32,463 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-12 13:51:33,696 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-12 13:51:33,697 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-12 13:52:03,526 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-12 13:52:03,527 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-12 13:53:02,326 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-12 13:53:02,327 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-12 13:55:05,270 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-12 13:55:05,492 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-12 13:55:05,494 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-12 13:55:06,517 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-12 13:55:50,884 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-12 13:55:50,886 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-12 13:55:50,888 [INFO] (main.py:87) Starting file watcher.
+2025-12-12 13:55:50,891 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-12 13:55:50,892 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-12 13:56:02,309 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-12 13:56:02,310 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-12 13:56:10,255 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:56:10,256 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:56:10,658 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:56:10,659 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-12 13:56:10
+2025-12-12 13:56:10,661 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-12 13:56:10,701 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-12 13:56:12,254 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 3386994854799842
+2025-12-12 13:56:12,257 [INFO] (sender.py:71) Upload successful. Media ID: 3386994854799842
+2025-12-12 13:56:12,257 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-12 13:56:13,894 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-12 13:56:13,896 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-12 13:56:13,898 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-12 13:56:13,900 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:20:53,769 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-13 11:20:53,773 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-13 11:20:53,775 [INFO] (main.py:87) Starting file watcher.
+2025-12-13 11:20:53,780 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-13 11:20:53,780 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-13 11:22:02,856 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:02,857 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:03,258 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:03,259 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-13 11:22:02
+2025-12-13 11:22:03,260 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-13 11:22:03,299 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 11:22:05,298 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1393769875796984
+2025-12-13 11:22:05,299 [INFO] (sender.py:71) Upload successful. Media ID: 1393769875796984
+2025-12-13 11:22:05,300 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-13 11:22:07,592 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-13 11:22:07,593 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-13 11:22:07,593 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:07,595 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:40,229 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:40,230 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:40,632 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:40,634 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-13 11:22:40
+2025-12-13 11:22:40,636 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-13 11:22:40,686 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 11:22:42,449 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1921154921798042
+2025-12-13 11:22:42,451 [INFO] (sender.py:71) Upload successful. Media ID: 1921154921798042
+2025-12-13 11:22:42,452 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-13 11:22:43,721 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-13 11:22:43,723 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-13 11:22:43,724 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:22:43,727 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 11:31:12,263 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-13 11:31:12,353 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-13 11:31:12,478 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-13 11:31:13,512 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-13 12:03:46,864 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-13 12:03:46,868 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-13 12:03:46,870 [INFO] (main.py:87) Starting file watcher.
+2025-12-13 12:03:46,878 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-13 12:03:46,880 [INFO] (file_watcher.py:97) File watcher started. Monitoring incoming PDFs...
+2025-12-13 12:04:17,193 [INFO] (file_watcher.py:55) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:04:17,194 [INFO] (utils.py:87) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:04:17,597 [INFO] (utils.py:99) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:04:17,598 [INFO] (file_watcher.py:65) Arrival timestamp: 2025-12-13 12:04:17
+2025-12-13 12:04:17,600 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-13 12:04:17,651 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 12:04:19,702 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 2087035025448184
+2025-12-13 12:04:19,704 [INFO] (sender.py:71) Upload successful. Media ID: 2087035025448184
+2025-12-13 12:04:19,706 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-13 12:04:20,929 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-13 12:04:20,931 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-13 12:04:20,932 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:04:20,934 [INFO] (utils.py:125) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:05:08,182 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-13 12:05:08,517 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-13 12:05:08,517 [INFO] (file_watcher.py:106) Stopping file watcher...
+2025-12-13 12:05:09,541 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-13 12:10:19,276 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-13 12:10:19,278 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-13 12:10:19,279 [INFO] (main.py:87) Starting file watcher.
+2025-12-13 12:10:19,284 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-13 12:10:19,284 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-13 12:11:43,084 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:11:43,085 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:11:43,487 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:11:43,488 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-13 12:11:43
+2025-12-13 12:11:43,490 [INFO] (sender.py:55) Sending PDF to 1 recipients...
+2025-12-13 12:11:43,532 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 12:11:45,646 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1911207089833361
+2025-12-13 12:11:45,647 [INFO] (sender.py:71) Upload successful. Media ID: 1911207089833361
+2025-12-13 12:11:45,648 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-13 12:11:46,839 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-13 12:11:46,840 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-13 12:11:46,840 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:11:46,841 [INFO] (utils.py:105) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:15:54,545 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-13 12:15:54,546 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-13 12:16:49,471 [INFO] (config_manager.py:71) numbers.json updated.
+2025-12-13 12:16:49,472 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-13 12:17:00,344 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:17:00,345 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:17:00,746 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:17:00,748 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-13 12:17:00
+2025-12-13 12:17:00,750 [INFO] (sender.py:55) Sending PDF to 2 recipients...
+2025-12-13 12:17:00,787 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 12:17:02,980 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1519291319182767
+2025-12-13 12:17:02,982 [INFO] (sender.py:71) Upload successful. Media ID: 1519291319182767
+2025-12-13 12:17:02,983 [INFO] (sender.py:82) Sending to +918072650412 (Attempt 1/3)
+2025-12-13 12:17:04,313 [INFO] (whatsapp_api.py:119) Send OK → +918072650412
+2025-12-13 12:17:04,315 [INFO] (sender.py:94) Successfully sent to +918072650412
+2025-12-13 12:17:04,316 [INFO] (sender.py:82) Sending to +919940067464 (Attempt 1/3)
+2025-12-13 12:17:05,972 [INFO] (whatsapp_api.py:119) Send OK → +919940067464
+2025-12-13 12:17:05,974 [INFO] (sender.py:94) Successfully sent to +919940067464
+2025-12-13 12:17:05,975 [INFO] (sender.py:106) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:17:05,978 [INFO] (utils.py:105) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:17:53,488 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-13 12:17:53,705 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-13 12:17:53,706 [INFO] (file_watcher.py:107) Stopping file watcher...
+2025-12-13 12:17:54,732 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-13 12:57:32,944 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-13 12:57:32,974 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-13 12:57:32,976 [INFO] (main.py:87) Starting file watcher.
+2025-12-13 12:57:32,980 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-13 12:57:32,981 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-13 12:58:31,172 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:58:31,173 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:58:31,575 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:58:31,576 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-13 12:58:31
+2025-12-13 12:58:31,579 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 12:58:31,612 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 12:58:31,621 [ERROR] (whatsapp_api.py:66) Upload failed (IO error): HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/878822341984809/media (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001DC30DE9BE0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2025-12-13 12:58:31,622 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:58:31,629 [ERROR] (utils.py:131) Moved to failed folder safely: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:58:32,986 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=55 min | interval=3 min
+2025-12-13 12:58:32,988 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 12:58:33,031 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 12:58:33,036 [ERROR] (whatsapp_api.py:66) Upload failed (IO error): HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/878822341984809/media (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001DC30DA7D90>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2025-12-13 12:58:33,037 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:58:33,037 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 12:58:33,038 [INFO] (file_watcher.py:140) Auto-retrying HF-128-OP-50-60-SETTING.pdf | age=55 min | interval=3 min
+2025-12-13 12:58:33,039 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 12:58:33,063 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 12:58:33,072 [ERROR] (whatsapp_api.py:66) Upload failed (IO error): HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/878822341984809/media (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001DC30E1C7D0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2025-12-13 12:58:33,075 [ERROR] (sender.py:73) Upload failed for HF-128-OP-50-60-SETTING.pdf
+2025-12-13 12:58:33,084 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-128-OP-50-60-SETTING.pdf
+2025-12-13 12:58:33,085 [INFO] (file_watcher.py:140) Auto-retrying R2022-BTech_IT-02April25.pdf | age=55 min | interval=3 min
+2025-12-13 12:58:33,086 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 12:58:33,183 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 12:58:33,196 [ERROR] (whatsapp_api.py:66) Upload failed (IO error): HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/878822341984809/media (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001DC30E1CB90>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2025-12-13 12:58:33,197 [ERROR] (sender.py:73) Upload failed for R2022-BTech_IT-02April25.pdf
+2025-12-13 12:58:33,198 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: R2022-BTech_IT-02April25.pdf
+2025-12-13 13:01:33,208 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=58 min | interval=3 min
+2025-12-13 13:01:33,210 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 13:01:33,213 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 13:01:35,236 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Saturday, 13-Dec-25 23:00:00 PST. The current time is Saturday, 13-Dec-25 23:29:17 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"Ao-Z4K8FD8BjFXqjcMVrvyd"}}
+2025-12-13 13:01:35,241 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 13:01:35,243 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 13:01:35,244 [INFO] (file_watcher.py:140) Auto-retrying HF-128-OP-50-60-SETTING.pdf | age=58 min | interval=3 min
+2025-12-13 13:01:35,246 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 13:01:35,248 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 13:01:37,814 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Saturday, 13-Dec-25 23:00:00 PST. The current time is Saturday, 13-Dec-25 23:29:20 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"At2O-rQ8h5AOYv_zqT21FxZ"}}
+2025-12-13 13:01:37,817 [ERROR] (sender.py:73) Upload failed for HF-128-OP-50-60-SETTING.pdf
+2025-12-13 13:01:37,818 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-128-OP-50-60-SETTING.pdf
+2025-12-13 13:01:37,820 [INFO] (file_watcher.py:140) Auto-retrying R2022-BTech_IT-02April25.pdf | age=58 min | interval=3 min
+2025-12-13 13:01:37,822 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 13:01:37,825 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 13:02:04,841 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-13 13:02:05,000 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-13 13:02:09,015 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-13 15:24:12,661 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-13 15:24:12,663 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-13 15:24:12,665 [INFO] (main.py:87) Starting file watcher.
+2025-12-13 15:24:12,673 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-13 15:24:12,674 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-13 15:24:43,808 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:24:43,809 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:24:44,211 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:24:44,212 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-13 15:24:43
+2025-12-13 15:24:44,213 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 15:24:44,248 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 15:24:44,259 [ERROR] (whatsapp_api.py:66) Upload failed (IO error): HTTPSConnectionPool(host='graph.facebook.com', port=443): Max retries exceeded with url: /v19.0/878822341984809/media (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x000001F8739F9BE0>: Failed to resolve 'graph.facebook.com' ([Errno 11001] getaddrinfo failed)"))
+2025-12-13 15:24:44,260 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:24:44,267 [ERROR] (utils.py:131) Moved to failed folder safely: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:25:12,678 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=0 min | interval=3 min
+2025-12-13 15:25:12,679 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 15:25:12,711 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 15:25:13,669 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Saturday, 13-Dec-25 23:00:00 PST. The current time is Sunday, 14-Dec-25 01:52:56 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"Agf2m2FHwTb18xsS10H0kll"}}
+2025-12-13 15:25:13,672 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:25:13,674 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:28:05,841 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-13 15:28:06,150 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-13 15:28:10,182 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-13 15:28:12,717 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-13 15:28:12,719 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-13 15:28:12,721 [INFO] (main.py:87) Starting file watcher.
+2025-12-13 15:28:12,725 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-13 15:28:12,726 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-13 15:28:48,197 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:28:48,198 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:28:48,599 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:28:48,601 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-13 15:24:44
+2025-12-13 15:28:48,603 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 15:28:48,605 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 15:28:50,011 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Saturday, 13-Dec-25 23:00:00 PST. The current time is Sunday, 14-Dec-25 01:56:32 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AclC9TiKJy3WoVKv0VXqm1z"}}
+2025-12-13 15:28:50,014 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:28:50,027 [ERROR] (utils.py:131) Moved to failed folder safely: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:29:12,728 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=4 min | interval=3 min
+2025-12-13 15:29:12,729 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 15:29:12,741 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 15:29:13,636 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Saturday, 13-Dec-25 23:00:00 PST. The current time is Sunday, 14-Dec-25 01:56:56 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AFwX8VdEgerssxhdHtlhKyz"}}
+2025-12-13 15:29:13,637 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:29:13,638 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:29:53,125 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-13 15:29:53,379 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-13 15:29:57,407 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-13 15:30:00,141 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-13 15:30:00,144 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-13 15:30:00,145 [INFO] (main.py:87) Starting file watcher.
+2025-12-13 15:30:00,151 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-13 15:30:00,151 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-13 15:30:20,520 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:30:20,522 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:30:20,924 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:30:20,925 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-13 15:30:20
+2025-12-13 15:30:20,927 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-13 15:30:20,967 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-13 15:30:22,068 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Saturday, 13-Dec-25 23:00:00 PST. The current time is Sunday, 14-Dec-25 01:58:04 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"ACo3TanSSMDaEKGbbepwXxF"}}
+2025-12-13 15:30:22,070 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-13 15:30:22,084 [ERROR] (utils.py:131) Moved to failed folder safely: HF-125-OP-95-SC-383-P1.pdf
+2025-12-14 09:57:56,278 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-14 09:57:56,297 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-14 09:57:56,299 [INFO] (main.py:87) Starting file watcher.
+2025-12-14 09:57:56,306 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-14 09:57:56,306 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-14 09:58:56,310 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=1114 min | interval=15 min
+2025-12-14 09:58:56,312 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-14 09:58:56,347 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-14 09:58:57,518 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Saturday, 13-Dec-25 23:00:00 PST. The current time is Sunday, 14-Dec-25 20:26:38 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AWMp0Mfv13pQRgF8YR-Bjbf"}}
+2025-12-14 09:58:57,522 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-14 09:58:57,523 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-14 10:00:01,200 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-14 10:00:01,201 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-14 10:00:01,604 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-14 10:00:01,606 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-14 10:00:01
+2025-12-14 10:00:01,608 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-14 10:00:01,677 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-14 10:00:03,771 [INFO] (whatsapp_api.py:76) Upload OK. Media ID: 1194996212555486
+2025-12-14 10:00:03,773 [INFO] (sender.py:76) Upload successful. Media ID: 1194996212555486
+2025-12-14 10:00:03,774 [INFO] (sender.py:102) Sending to +918072650412 (Attempt 1/3)
+2025-12-17 08:50:21,137 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-17 08:50:21,162 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-17 08:50:21,164 [INFO] (main.py:87) Starting file watcher.
+2025-12-17 08:50:21,171 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-17 08:50:21,171 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-17 08:50:56,383 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 08:50:56,384 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 08:50:56,785 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 08:50:56,786 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-14 10:00:01
+2025-12-17 08:50:56,788 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-17 08:50:56,824 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-17 08:50:57,740 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Sunday, 14-Dec-25 22:00:00 PST. The current time is Wednesday, 17-Dec-25 19:18:34 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"ATE9G551kf9jqcFTuPecgY3"}}
+2025-12-17 08:50:57,744 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 08:50:57,751 [ERROR] (utils.py:131) Moved to failed folder safely: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 08:51:21,176 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=5366 min | interval=60 min
+2025-12-17 08:51:21,178 [INFO] (sender.py:60) Sending PDF to 2 recipients...
+2025-12-17 08:51:21,216 [INFO] (whatsapp_api.py:62) Uploading PDF to WhatsApp Cloud API...
+2025-12-17 08:51:22,110 [ERROR] (whatsapp_api.py:71) Upload failed [401]: {"error":{"message":"Error validating access token: Session has expired on Sunday, 14-Dec-25 22:00:00 PST. The current time is Wednesday, 17-Dec-25 19:18:58 PST.","type":"OAuthException","code":190,"error_subcode":463,"fbtrace_id":"AH3Fhtizbx6nCa_4gXe3gtG"}}
+2025-12-17 08:51:22,112 [ERROR] (sender.py:73) Upload failed for HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 08:51:22,113 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 09:13:33,921 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-17 09:13:33,945 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-17 09:13:33,946 [INFO] (main.py:87) Starting file watcher.
+2025-12-17 09:13:33,949 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-17 09:14:17,337 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 09:14:17,338 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 09:14:17,740 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 09:14:17,741 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-17 09:14:17
+2025-12-17 09:14:17,994 [ERROR] (teams_api.py:38) Token error: {"error":"invalid_request","error_description":"AADSTS900023: Specified tenant identifier '...' is neither a valid DNS name, nor a valid external domain. Trace ID: 748e8df8-871c-46c6-8a23-817535723e00 Correlation ID: 6cfa0ef8-f74e-42fb-8a64-ebdbab6d3242 Timestamp: 2025-12-18 03:41:54Z","error_codes":[900023],"timestamp":"2025-12-18 03:41:54Z","trace_id":"748e8df8-871c-46c6-8a23-817535723e00","correlation_id":"6cfa0ef8-f74e-42fb-8a64-ebdbab6d3242","error_uri":"https://login.microsoftonline.com/error?code=900023"}
+2025-12-17 09:14:17,996 [ERROR] (sender.py:69) Failed to obtain Microsoft Graph access token
+2025-12-17 09:14:18,003 [ERROR] (utils.py:131) Moved to failed folder safely: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 09:14:33,954 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=22 min | interval=3 min
+2025-12-17 09:14:34,163 [ERROR] (teams_api.py:38) Token error: {"error":"invalid_request","error_description":"AADSTS900023: Specified tenant identifier '...' is neither a valid DNS name, nor a valid external domain. Trace ID: 075627e1-a1cc-4ee2-aa37-5cab17713600 Correlation ID: 33734522-0bb9-4986-9f01-8922ab1e6c60 Timestamp: 2025-12-18 03:42:10Z","error_codes":[900023],"timestamp":"2025-12-18 03:42:10Z","trace_id":"075627e1-a1cc-4ee2-aa37-5cab17713600","correlation_id":"33734522-0bb9-4986-9f01-8922ab1e6c60","error_uri":"https://login.microsoftonline.com/error?code=900023"}
+2025-12-17 09:14:34,166 [ERROR] (sender.py:69) Failed to obtain Microsoft Graph access token
+2025-12-17 09:14:34,168 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 09:17:34,174 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=25 min | interval=3 min
+2025-12-17 09:17:34,479 [ERROR] (teams_api.py:38) Token error: {"error":"invalid_request","error_description":"AADSTS900023: Specified tenant identifier '...' is neither a valid DNS name, nor a valid external domain. Trace ID: 1a680a47-9fd6-4a24-94bc-58ad1aa72500 Correlation ID: b3d2a111-ca84-4909-855f-b23fcb67a174 Timestamp: 2025-12-18 03:45:11Z","error_codes":[900023],"timestamp":"2025-12-18 03:45:11Z","trace_id":"1a680a47-9fd6-4a24-94bc-58ad1aa72500","correlation_id":"b3d2a111-ca84-4909-855f-b23fcb67a174","error_uri":"https://login.microsoftonline.com/error?code=900023"}
+2025-12-17 09:17:34,480 [ERROR] (sender.py:69) Failed to obtain Microsoft Graph access token
+2025-12-17 09:17:34,481 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 09:20:34,516 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=28 min | interval=3 min
+2025-12-17 09:20:34,671 [ERROR] (teams_api.py:38) Token error: {"error":"invalid_request","error_description":"AADSTS900023: Specified tenant identifier '...' is neither a valid DNS name, nor a valid external domain. Trace ID: f4cfb48d-fa07-439f-8bd0-aa308daf0900 Correlation ID: e70aaa31-8e20-440c-9175-56fd817c20c8 Timestamp: 2025-12-18 03:48:11Z","error_codes":[900023],"timestamp":"2025-12-18 03:48:11Z","trace_id":"f4cfb48d-fa07-439f-8bd0-aa308daf0900","correlation_id":"e70aaa31-8e20-440c-9175-56fd817c20c8","error_uri":"https://login.microsoftonline.com/error?code=900023"}
+2025-12-17 09:20:34,674 [ERROR] (sender.py:69) Failed to obtain Microsoft Graph access token
+2025-12-17 09:20:34,675 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-17 09:22:07,937 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-17 09:22:08,418 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-17 09:22:11,422 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-18 10:19:18,208 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-18 10:19:18,227 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-18 10:19:18,229 [INFO] (main.py:87) Starting file watcher.
+2025-12-18 10:19:18,231 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-18 10:19:53,103 [INFO] (file_watcher.py:57) New file detected: report.pdf
+2025-12-18 10:19:53,103 [INFO] (utils.py:71) Waiting for file copy to complete: report.pdf
+2025-12-18 10:19:53,505 [INFO] (utils.py:81) File copy completed: data/incoming\report.pdf
+2025-12-18 10:19:53,507 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-18 10:19:53
+2025-12-18 10:19:53,508 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-18 10:19:53,664 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-18 10:19:56,545 [ERROR] (email_api.py:70) Email sending failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-34e772ac06fsm1394687a91.11 - gsmtp')
+2025-12-18 10:19:56,546 [ERROR] (sender.py:86) SEND FAILED: report.pdf
+2025-12-18 10:19:56,566 [ERROR] (utils.py:131) Moved to failed folder safely: report.pdf
+2025-12-18 10:20:18,234 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=7 min | interval=3 min
+2025-12-18 10:20:18,236 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-18 10:20:18,278 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-18 10:20:20,704 [ERROR] (email_api.py:70) Email sending failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-7ff7e589b0csm927751b3a.56 - gsmtp')
+2025-12-18 10:20:20,706 [ERROR] (sender.py:86) SEND FAILED: HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:20:20,708 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:20:20,709 [INFO] (file_watcher.py:140) Auto-retrying report.pdf | age=0 min | interval=3 min
+2025-12-18 10:20:20,711 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-18 10:20:20,798 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-18 10:20:23,037 [ERROR] (email_api.py:70) Email sending failed: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2a2f3d5d428sm8420775ad.73 - gsmtp')
+2025-12-18 10:20:23,039 [ERROR] (sender.py:86) SEND FAILED: report.pdf
+2025-12-18 10:20:23,040 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: report.pdf
+2025-12-18 10:20:25,339 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-18 10:20:25,804 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-18 10:20:28,826 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-18 10:23:00,884 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-18 10:23:00,894 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-18 10:23:00,895 [INFO] (main.py:87) Starting file watcher.
+2025-12-18 10:23:00,896 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-18 10:23:21,700 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:23:21,701 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:23:22,102 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:23:22,104 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-18 10:23:21
+2025-12-18 10:23:22,105 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-18 10:23:22,170 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-18 10:23:27,516 [INFO] (email_api.py:66) Email sent successfully
+2025-12-18 10:23:27,517 [INFO] (sender.py:83) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:23:27,519 [INFO] (utils.py:105) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:24:00,898 [INFO] (file_watcher.py:140) Auto-retrying HF-125-OP-95-SC-383-P1.pdf | age=11 min | interval=3 min
+2025-12-18 10:24:00,900 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-18 10:24:00,906 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-18 10:24:05,114 [INFO] (email_api.py:66) Email sent successfully
+2025-12-18 10:24:05,115 [INFO] (sender.py:83) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:24:05,117 [INFO] (utils.py:105) Deleted file: data/failed\HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:24:05,118 [INFO] (file_watcher.py:154) Retry SUCCESS → deleted: HF-125-OP-95-SC-383-P1.pdf
+2025-12-18 10:24:05,119 [INFO] (file_watcher.py:140) Auto-retrying report.pdf | age=4 min | interval=3 min
+2025-12-18 10:24:05,121 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-18 10:24:05,167 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-18 10:25:19,673 [INFO] (email_api.py:66) Email sent successfully
+2025-12-18 10:25:19,676 [INFO] (sender.py:83) SEND SUCCESS: report.pdf
+2025-12-18 10:25:19,679 [INFO] (utils.py:105) Deleted file: data/failed\report.pdf
+2025-12-18 10:25:19,680 [INFO] (file_watcher.py:154) Retry SUCCESS → deleted: report.pdf
+2025-12-18 10:27:00,125 [INFO] (file_watcher.py:57) New file detected: CMM_Project_proposal.pdf
+2025-12-18 10:27:00,125 [INFO] (utils.py:71) Waiting for file copy to complete: CMM_Project_proposal.pdf
+2025-12-18 10:27:00,527 [INFO] (utils.py:81) File copy completed: data/incoming\CMM_Project_proposal.pdf
+2025-12-18 10:27:00,528 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-18 10:27:00
+2025-12-18 10:27:00,529 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-18 10:27:00,755 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-18 10:27:31,833 [INFO] (email_api.py:66) Email sent successfully
+2025-12-18 10:27:31,836 [INFO] (sender.py:83) SEND SUCCESS: CMM_Project_proposal.pdf
+2025-12-18 10:27:31,839 [INFO] (utils.py:105) Deleted file: data/incoming\CMM_Project_proposal.pdf
+2025-12-18 10:43:46,474 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-18 10:43:46,524 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-18 10:43:49,534 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-19 07:13:10,213 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-19 07:13:10,216 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-19 07:13:10,218 [INFO] (main.py:87) Starting file watcher.
+2025-12-19 07:13:10,220 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-19 07:20:47,479 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-19 07:20:47,623 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-19 07:20:50,640 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-19 07:20:57,701 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-19 07:20:57,703 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-19 07:20:57,704 [INFO] (main.py:87) Starting file watcher.
+2025-12-19 07:20:57,706 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-19 07:20:57,712 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-19 07:26:06,408 [INFO] (config_manager.py:69) numbers.json updated (email recipients).
+2025-12-19 07:26:06,409 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-19 07:26:45,893 [INFO] (file_watcher.py:57) New file detected: report.pdf
+2025-12-19 07:26:45,893 [INFO] (utils.py:71) Waiting for file copy to complete: report.pdf
+2025-12-19 07:26:46,296 [INFO] (utils.py:81) File copy completed: data/incoming\report.pdf
+2025-12-19 07:26:46,297 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-19 07:26:45
+2025-12-19 07:26:46,298 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-19 07:26:46,464 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-19 07:28:45,125 [ERROR] (email_api.py:70) Email sending failed: Connection unexpectedly closed: [WinError 10053] An established connection was aborted by the software in your host machine
+2025-12-19 07:28:45,128 [ERROR] (sender.py:86) SEND FAILED: report.pdf
+2025-12-19 07:28:45,136 [ERROR] (utils.py:131) Moved to failed folder safely: report.pdf
+2025-12-19 07:28:57,728 [INFO] (file_watcher.py:140) Auto-retrying report.pdf | age=0 min | interval=3 min
+2025-12-19 07:28:57,729 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-19 07:28:57,841 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-19 07:30:11,275 [ERROR] (email_api.py:70) Email sending failed: Server not connected
+2025-12-19 07:30:11,277 [ERROR] (sender.py:86) SEND FAILED: report.pdf
+2025-12-19 07:30:11,278 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: report.pdf
+2025-12-19 07:31:43,010 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-19 07:31:43,501 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-19 07:31:47,532 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-19 07:31:50,371 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-19 07:31:50,373 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-19 07:31:50,374 [INFO] (main.py:87) Starting file watcher.
+2025-12-19 07:31:50,378 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-19 07:31:50,379 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-19 07:32:03,017 [INFO] (file_watcher.py:57) New file detected: report.pdf
+2025-12-19 07:32:03,017 [INFO] (utils.py:71) Waiting for file copy to complete: report.pdf
+2025-12-19 07:32:03,419 [INFO] (utils.py:81) File copy completed: data/incoming\report.pdf
+2025-12-19 07:32:03,420 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-19 07:28:45
+2025-12-19 07:32:03,421 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-19 07:32:03,557 [INFO] (email_api.py:58) Connecting to SMTP server
+2025-12-19 07:32:48,915 [INFO] (email_api.py:66) Email sent successfully
+2025-12-19 07:32:48,919 [INFO] (sender.py:83) SEND SUCCESS: report.pdf
+2025-12-19 07:32:48,921 [INFO] (utils.py:105) Deleted file: data/incoming\report.pdf
+2025-12-19 07:34:05,865 [INFO] (file_watcher.py:57) New file detected: ci fat 2 notes.pdf
+2025-12-19 07:34:05,866 [INFO] (utils.py:71) Waiting for file copy to complete: ci fat 2 notes.pdf
+2025-12-19 07:34:06,267 [INFO] (utils.py:81) File copy completed: data/incoming\ci fat 2 notes.pdf
+2025-12-19 07:34:06,268 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-19 07:34:05
+2025-12-19 07:34:06,269 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-19 07:34:06,299 [ERROR] (email_api.py:38) No receiver emails configured
+2025-12-19 07:34:06,300 [ERROR] (sender.py:86) SEND FAILED: ci fat 2 notes.pdf
+2025-12-19 07:34:06,317 [ERROR] (utils.py:131) Moved to failed folder safely: ci fat 2 notes.pdf
+2025-12-19 07:34:50,387 [INFO] (file_watcher.py:140) Auto-retrying ci fat 2 notes.pdf | age=0 min | interval=3 min
+2025-12-19 07:34:50,389 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-19 07:34:50,391 [ERROR] (email_api.py:38) No receiver emails configured
+2025-12-19 07:34:50,391 [ERROR] (sender.py:86) SEND FAILED: ci fat 2 notes.pdf
+2025-12-19 07:34:50,393 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: ci fat 2 notes.pdf
+2025-12-19 07:37:50,399 [INFO] (file_watcher.py:140) Auto-retrying ci fat 2 notes.pdf | age=3 min | interval=3 min
+2025-12-19 07:37:50,401 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-19 07:37:50,403 [ERROR] (email_api.py:38) No receiver emails configured
+2025-12-19 07:37:50,404 [ERROR] (sender.py:86) SEND FAILED: ci fat 2 notes.pdf
+2025-12-19 07:37:50,405 [WARNING] (file_watcher.py:157) Retry FAILED → will retry later: ci fat 2 notes.pdf
+2025-12-19 07:38:02,287 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-19 07:38:02,624 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-19 07:38:06,654 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-19 07:38:11,673 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-19 07:38:11,675 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-19 07:38:11,676 [INFO] (main.py:87) Starting file watcher.
+2025-12-19 07:38:11,680 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-19 07:38:11,680 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-19 07:38:34,931 [INFO] (config_manager.py:69) numbers.json updated (email recipients).
+2025-12-19 07:38:34,932 [INFO] (routes.py:65) numbers.json updated through UI
+2025-12-19 07:39:03,081 [INFO] (file_watcher.py:57) New file detected: ci fat 2 notes.pdf
+2025-12-19 07:39:03,082 [INFO] (utils.py:71) Waiting for file copy to complete: ci fat 2 notes.pdf
+2025-12-19 07:39:03,486 [INFO] (utils.py:81) File copy completed: data/incoming\ci fat 2 notes.pdf
+2025-12-19 07:39:03,488 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-19 07:39:03
+2025-12-19 07:39:03,489 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-19 07:39:03,815 [INFO] (email_api.py:60) Connecting to SMTP server
+2025-12-19 07:40:52,817 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-19 07:40:53,058 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-19 07:40:53,262 [ERROR] (email_api.py:72) Email sending failed: Server not connected
+2025-12-19 07:40:53,269 [ERROR] (sender.py:86) SEND FAILED: ci fat 2 notes.pdf
+2025-12-19 07:40:53,288 [ERROR] (utils.py:131) Moved to failed folder safely: ci fat 2 notes.pdf
+2025-12-19 07:40:57,083 [INFO] (main.py:208) CMM Automation stopped cleanly.
+2025-12-19 07:44:16,152 [INFO] (main.py:147) Starting CMM Automation application (debug=False)
+2025-12-19 07:44:16,155 [INFO] (main.py:154) Configuration manager initialized.
+2025-12-19 07:44:16,157 [INFO] (main.py:87) Starting file watcher.
+2025-12-19 07:44:16,160 [INFO] (file_watcher.py:98) File watcher started. Monitoring incoming PDFs...
+2025-12-19 07:44:16,163 [INFO] (main.py:63) Starting Web UI on 0.0.0.0:5000 (debug=False)
+2025-12-19 07:44:31,365 [INFO] (file_watcher.py:57) New file detected: HF-125-OP-95-SC-383-P1.pdf
+2025-12-19 07:44:31,365 [INFO] (utils.py:71) Waiting for file copy to complete: HF-125-OP-95-SC-383-P1.pdf
+2025-12-19 07:44:31,767 [INFO] (utils.py:81) File copy completed: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-19 07:44:31,769 [INFO] (file_watcher.py:67) Arrival timestamp: 2025-12-19 07:44:31
+2025-12-19 07:44:31,770 [INFO] (sender.py:69) Sending PDF via Email
+2025-12-19 07:44:31,832 [INFO] (email_api.py:60) Connecting to SMTP server
+2025-12-19 07:44:37,935 [INFO] (email_api.py:68) Email sent successfully to 2 recipients
+2025-12-19 07:44:37,936 [INFO] (sender.py:83) SEND SUCCESS: HF-125-OP-95-SC-383-P1.pdf
+2025-12-19 07:44:37,939 [INFO] (utils.py:105) Deleted file: data/incoming\HF-125-OP-95-SC-383-P1.pdf
+2025-12-19 07:44:52,520 [INFO] (main.py:108) Received signal 2, initiating graceful shutdown.
+2025-12-19 07:44:52,708 [INFO] (main.py:200) Shutdown requested — waiting for threads to finish (brief wait).
+2025-12-19 07:44:56,726 [INFO] (main.py:208) CMM Automation stopped cleanly.

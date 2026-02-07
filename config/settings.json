@@ -1,0 +1,9 @@
+{
+  "SMTP_SERVER": "smtp.gmail.com",
+  "SMTP_PORT": 587,
+  "SENDER_EMAIL": "2023it0190@svce.ac.in",
+  "APP_PASSWORD": "uccm glak jgew zscl",
+  "RETRY_COUNT": 3
+}
+
+
